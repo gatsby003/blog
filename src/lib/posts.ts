@@ -86,6 +86,20 @@ export const posts: Post[] = [
       "Most of this is engineering nobody sees: a stable frame budget, deterministic physics, forgiving input buffers. The design gets the credit, but the feel comes from the plumbing.",
     ],
   },
+  {
+    slug: "listening-to-albums-again",
+    title: "Listening to Albums Again",
+    date: "2026-07-31",
+    excerpt:
+      "What shuffle costs you, and why sequencing is part of the music itself.",
+    tags: ["music", "attention"],
+    content: [
+      "Shuffle optimises for the next good minute. An album optimises for the fortieth, which is why a record that sounds unremarkable on a playlist can be excellent when its tracks arrive in the order the artist chose.",
+      "Sequencing carries real information: the quiet track before the loud one, the reprise that only lands because you heard the motif twenty minutes earlier. Skipping it is like reading the chapters of a novel out of order.",
+      "Listening straight through also asks something of you. It is one of the few remaining habits where the reward comes from not interrupting, and it gets easier the more often you do it.",
+      "The practical version is small: pick one record a week, no skipping, no second screen. Most of them will be fine, and one or two will rearrange how you hear everything else.",
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
