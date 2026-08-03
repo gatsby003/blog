@@ -72,6 +72,20 @@ export const posts: Post[] = [
       "It transfers to anything you build. Ruthless trimming, planted context, and a clear sense of the ending are as useful in a codebase or a piece of writing as they are in a cutting room.",
     ],
   },
+  {
+    slug: "why-good-games-feel-good",
+    title: "Why Good Games Feel Good",
+    date: "2026-07-31",
+    excerpt:
+      "Input latency, feedback loops, and the unglamorous engineering behind game feel.",
+    tags: ["gaming", "design"],
+    content: [
+      "Game feel is mostly latency and feedback. A jump that responds within a couple of frames, with a sound, a screen shake and a particle burst confirming it, reads as satisfying long before anyone notices the level design.",
+      "The loop underneath is always the same: a clear goal, an action, immediate feedback, and a small change to the world. When a game drags, one of those four is usually missing rather than the whole design being wrong.",
+      "Difficulty is a pacing tool, not a badge. The games people finish are the ones that teach a mechanic in a safe room, test it once, then combine it with something learned earlier — a curriculum disguised as levels.",
+      "Most of this is engineering nobody sees: a stable frame budget, deterministic physics, forgiving input buffers. The design gets the credit, but the feel comes from the plumbing.",
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
