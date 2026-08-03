@@ -58,6 +58,20 @@ export const posts: Post[] = [
       "The honest limitation is judgement. An agent will confidently pick an approach when the real answer is to ask whether the feature should exist. Deciding what to build, and what good looks like, is still the part you keep.",
     ],
   },
+  {
+    slug: "what-movies-teach-about-pacing",
+    title: "What Movies Teach About Pacing",
+    date: "2026-07-31",
+    excerpt:
+      "Editing, setup and payoff, and why the best films cut more than they add.",
+    tags: ["movies", "craft"],
+    content: [
+      "A film has roughly two hours to make you care, and almost every decision that matters is a decision about what to leave out. The cut is where the story is actually written.",
+      "Setup and payoff do the quiet work. A detail planted in the first ten minutes costs nothing to watch and pays for a scene an hour later that would otherwise need a paragraph of explanation.",
+      "The same instinct is why re-watching is worthwhile. Once you know where a film is going, the structure becomes visible: which scene exists only to move a character one step, and which scene earns its place twice.",
+      "It transfers to anything you build. Ruthless trimming, planted context, and a clear sense of the ending are as useful in a codebase or a piece of writing as they are in a cutting room.",
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
