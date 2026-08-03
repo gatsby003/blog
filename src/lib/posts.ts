@@ -44,6 +44,20 @@ export const posts: Post[] = [
       "Keep layout utilities on the container, keep visual utilities on the leaf, and let a small set of shared components own the repeated patterns.",
     ],
   },
+  {
+    slug: "coding-with-ai-agents",
+    title: "Coding With AI Agents",
+    date: "2026-07-30",
+    excerpt:
+      "What changes about day-to-day engineering when an agent writes the first draft of the code.",
+    tags: ["ai", "agents", "workflow"],
+    content: [
+      "The interesting shift is not autocomplete getting better. It is that an agent can hold a whole task — read the repo, run the build, read the failure, and try again — which moves the unit of delegation from a line of code to a piece of work.",
+      "That makes review the bottleneck rather than typing. The habits that pay off are the ones that make work reviewable: small diffs, a clear description of intent, and tests or a recorded run that show the change actually behaves as claimed.",
+      "It also rewards a legible codebase. Explicit types, obvious file layout, and a documented way to run the app and its tests are exactly the context an agent needs, and they happen to be what a new human teammate needs too.",
+      "The honest limitation is judgement. An agent will confidently pick an approach when the real answer is to ask whether the feature should exist. Deciding what to build, and what good looks like, is still the part you keep.",
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
